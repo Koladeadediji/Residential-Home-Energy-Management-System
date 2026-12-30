@@ -1,4 +1,4 @@
-# # Residential Home Energy Management System Using MATLAB
+## Residential Home Energy Management System Using MATLAB
 
 ## Project Overview
 
